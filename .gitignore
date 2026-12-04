@@ -1,0 +1,8 @@
+node_modules/
+data/
+.env
+*.sqlite*
+/dist/
+/common-ground-github.zip
+
+/backups/
